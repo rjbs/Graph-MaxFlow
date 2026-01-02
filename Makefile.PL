@@ -8,9 +8,9 @@ WriteMakefile(
     'NAME'		=> 'Graph::MaxFlow',
     'LICENSE'           => 'perl',
     'PREREQ_PM'         => { 'Graph' => "0.5" },
-    'VERSION_FROM'	=> 'MaxFlow.pm', # finds $VERSION
+    'VERSION_FROM'	=> 'lib/Graph/MaxFlow.pm', # finds $VERSION
     'dist'              => { COMPRESS => 'gzip -9f', SUFFIX => 'gz', },
     ($] >= 5.005 ?    ## Add these new keywords supported since 5.005
-      (ABSTRACT_FROM => 'MaxFlow.pm', # retrieve abstract from module
+      (ABSTRACT_FROM => 'lib/Graph/MaxFlow.pm', # retrieve abstract from module
        AUTHOR        => 'Walt Mankowski <waltman@pobox.com>') : ()),
 );

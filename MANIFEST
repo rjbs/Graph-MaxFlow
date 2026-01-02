@@ -1,5 +1,5 @@
 Changes
-MaxFlow.pm
+lib/Graph/MaxFlow.pm
 INSTALL
 Makefile.PL
 MANIFEST
